@@ -1,0 +1,88 @@
+Business Data Analysis Using SQL
+
+1. Project Overview
+
+This project focuses on analyzing business sales data using SQL. It explores customer information, product details, and order records to understand sales trends and business performance.
+
+The project uses sample business data to demonstrate how SQL can be applied to real-world business analysis.
+
+2. Project Objectives
+
+- Create and manage relational database tables.
+- Insert and explore sample business data.
+- Retrieve and filter records using SQL queries.
+- Sort and group data for analysis.
+- Apply aggregate functions to calculate business metrics.
+- Use JOIN operations to combine information from multiple tables.
+- Identify meaningful business insights from sales data.
+
+3. Tools and Technologies
+
+- MySQL
+- SQL
+- GitHub
+
+4. Database Structure
+
+The project contains three main tables:
+
+Customers
+
+- customer_id
+- customer_name
+- city
+- country
+
+Products
+
+- product_id
+- product_name
+- category
+- price
+
+Orders
+
+- order_id
+- customer_id
+- product_id
+- order_date
+- quantity
+
+Primary keys and foreign keys are used to establish relationships between the tables.
+
+5. SQL Operations Performed
+
+The following SQL concepts are demonstrated:
+
+- CREATE DATABASE and CREATE TABLE
+- INSERT INTO
+- SELECT and WHERE
+- ORDER BY
+- GROUP BY
+- COUNT(), SUM(), AVG(), MAX(), and MIN()
+- INNER JOIN
+- Monthly sales analysis
+- Business performance analysis
+
+6. Business Analysis
+
+The project analyzes:
+
+- Total sales by product.
+- Total sales by customer.
+- Sales performance by product category.
+- Monthly sales trends.
+- Customer sales performance.
+- Best-selling products.
+
+7. Business Insights
+
+The SQL queries help identify products generating higher sales, customers contributing to business revenue, and differences in sales across product categories and months.
+
+These findings demonstrate how structured data analysis can support business decision-making.
+
+8. Conclusion
+
+This project provides practical experience in SQL-based business data analysis. It demonstrates database creation, data manipulation, relational joins, aggregate functions, and business insight generation using MySQL.
+
+Note: The dataset used in this project is fictional sample data created for learning and demonstration purposes.
